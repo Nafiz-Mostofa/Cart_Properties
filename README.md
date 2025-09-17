@@ -1,4 +1,4 @@
-# assignment_9
+# Cart Properties for E-commerce App
 
 A new Flutter project.
 
